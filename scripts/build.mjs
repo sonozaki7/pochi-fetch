@@ -27,7 +27,7 @@ await writeFile(out+'/public/index.html',html.replace('</head>',[
   '  <meta property="og:title" content="Pochi Fetch">',
   '  <meta property="og:description" content="Bring a post to your own AI, project or conversation. Try a chart on your phone.">',
   '  <meta property="og:image" content="'+publicOrigin+'/icon.png">',
-  '  <meta property="og:image:alt" content="Pochi, a cream puppy with floppy ears">',
+  '  <meta property="og:image:alt" content="Pochi, a cream puppy with one floppy ear and one curled into an @ sign">',
   '  <meta property="og:url" content="'+publicOrigin+'/">',
   '  <meta property="og:type" content="website">','</head>'
 ].join('\n')));

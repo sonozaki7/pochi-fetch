@@ -38,7 +38,7 @@ function result(project: string, read: (db: Store) => object): CallToolResult {
 }
 
 function bridge(project: string) {
-  const server = new McpServer({ name: 'pochi-fetch', version: '0.1.0' }, {
+  const server = new McpServer({ name: 'pochi-fetch', version: '0.1.1' }, {
     instructions: guidance, maxToolInputElements: 8, logger: {}
   });
 

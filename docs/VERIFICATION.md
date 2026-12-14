@@ -1,4 +1,10 @@
-# What was checked for the 0.1.0 beta
+# Beta verification
+
+## 0.1.1 · Pochi’s mention ear
+
+The avatar, app icon and optional extension use the same artwork. Checked the circular crop at 20, 32 and 48 pixels on light and dark backgrounds and refreshed the phone screenshots with fictional data. The release passed 46 automated tests, 172 browser layout checks across six widths, the local community workflow and the isolated extension check. No X account or real model was used for this design change.
+
+## 0.1.0 · First community beta
 
 These are development and launch checks, not a promise of support for every browser, model, client or X subscription.
 
