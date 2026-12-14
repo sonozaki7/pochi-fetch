@@ -1,10 +1,10 @@
-# Pochi’s scowl
+# Pochi in cherry red
 
-<img src="app-icon.png" width="140" alt="Pochi, a scowling white puppy with a navy eye patch and one ear curled into an @ sign">
+<img src="app-icon.png" width="140" alt="Pochi, a scowling white puppy with a black eye patch and an @ ear on cherry red">
 
-Pochi is angry for no reason. One ear perks up at an **@** mention. The other folds into the eye patch. Keep the white brow and eye on the patch, the midnight ones on the other side, and a little space between the nose and the pout.
+Pochi is angry for no reason. One ear perks up at an **@** mention. The other folds into the eye patch. Keep the white brow and eye on the patch, the black ones on the other side, and a little space between the nose and the pout.
 
-**Palette:** periwinkle `#98A2FC`, midnight blue `#181A4C`, snow white `#FFFFFF`. The app uses midnight blue on periwinkle or white for text. Use the pale wash `#F8F9FF` for larger backgrounds, not the saturated icon color.
+**Palette:** cherry red `#F92D3D`, ink black `#161615`, white `#FFFFFF`. Use black text on the bright red, not white. The app keeps its main surfaces neutral and uses a deeper red for links.
 
 - [Full-size avatar](pochi.png) · 1254 × 1254 PNG. Use the whole square for an X profile. Let the app apply its own circular crop; don’t zoom or add a frame.
 - [App icon](app-icon.png) · 384 × 384 PNG. Used on the welcome, pairing and consent screens, on the home screen and in link previews.
@@ -12,21 +12,13 @@ Pochi is angry for no reason. One ear perks up at an **@** mention. The other fo
 
 ## Design source
 
-Made with the built-in OpenAI image generation tool, starting from [Pochi’s previous wink](https://github.com/sonozaki7/pochi-fetch/blob/v0.1.2/assets/pochi.png). The smaller files are resolution exports of the same artwork.
+Made with the built-in OpenAI image generation tool, using [the previous scowl](https://github.com/sonozaki7/pochi-fetch/blob/v0.1.3/assets/pochi.png) as the edit target. The palette values above are sampled from the finished icon. The smaller files are resolution exports of the same artwork.
 
 <details>
-<summary>Design prompts</summary>
+<summary>Color edit prompt</summary>
 
-**Expression**
-
-> Use case: logo-brand. Precise EDIT TARGET: the supplied square Pochi logo, the white puppy with a periwinkle background and the @ in its raised ear. Return ONE finished, full bleed square app icon with JUST its facial expression changed from winking to comically angry for absolutely no reason. Deadpan, tiny, absurdly grumpy. Imagine a baby puppy trying its hardest to be intimidating but remaining unbearably cute. Instantly readable as angry, not sad or sleepy.
+> Use case: logo-brand. EDIT TARGET: the supplied angry Pochi puppy logo. PALETTE SWAP ONLY, lock the geometry perfectly. Take the same icon and replace the periwinkle field with luminous punchy CHERRY RED #FF3448, edge to edge. Replace every midnight navy ink shape with a rich near-BLACK #151416. White remains bright pure white #FFFFFF. The result is a brilliant punchy red, black and white simple Japanese graphic logo. Flat color fills only. No remaining blue, periwinkle or purple, no orange, peach, brown, pale pink, gold, gradient, lighting, paper texture, filter or shadows.
 >
-> Replace the wink, the oval eye and the smile. Give it TWO little determined eyes staring right at you, each with a thick, very expressive, short diagonal brow furrowed DOWN toward the center like a V, higher at outer ends, low over little dot eyes. The pair on the viewer's left is pure white punched out of the midnight patch; the matching pair on the right is midnight on white. Bold compact forms with softly rounded ends and clean air gaps. The perfect little serious face. Keep exactly the cute rounded triangular button nose. Under the nose, instead of the smile give it a small, thick, emphatic DOWN-TURNED pout, a little upside-down U-shaped frown, rounded stroke, corners low. This is a super minimal Japanese graphic mascot with a big attitude. Prioritize the angry read at 32px. No extra symbols or marks, no stress mark, blush, lines, tears, teeth, tongue, accessories, words, angry emoji or red.
->
-> Strict identity lock: preserve the original head shape, tilt, round marshmallow cheeks, viewer's left dark floppy ear merging into the patch, and viewer's right perked ear with the exact bold white-and-midnight @ curl. Do not simplify or replace the @. Preserve original composition, size, placement and generous margin for a circular crop; the entire silhouette and both ears must fit. Identical THREE flat colors: periwinkle #98A2FC background to every edge, midnight blue #181A4C ink, and clean snow white. No gradients, lighting, texture, border, circle, frame, shadow, extra graphics or mockup. Only the same puppy with its fierce little scowl.
-
-**Small-size refinement**
-
-> Use case: logo-brand. EDIT TARGET: the supplied angry Pochi is nearly perfect. Precise finishing pass ONLY on spacing of the angry expression so it scales to a tiny avatar. Keep the exact two V-angled round-ended furrowed eyebrows, the two little dot eyes, the soft triangular button nose and the small upside-down U pout. Still furiously grumpy for no reason, cute rather than mean. Lift the eyebrows just enough to put a clean, clearly visible gap between each eyebrow and its angry little round dot eye. Both eyes should be perfect full circles, equal size, completely separate from the rounded eyebrow above, white-on-navy on the patch, navy-on-white on the other side. Gaps need to read even in a 40 pixel thumbnail; about the thickness of an eyebrow. Move the downturned mouth a hair lower so it also has clean white space between it and the nose. No other change, no extra marks. Keep the same size and positions of all other shapes. Preserve the EXACT ear silhouette, the @-shaped ear curl, the floppy ear and patch, the head, safe margins and full-bleed square #98A2FC periwinkle background. Identical flat midnight blue #181A4C and snow-white colors. One clean, bold, finished square app logo. No text, added details, red, frames or shadows.
+> Exactly preserve the silhouette of the white marshmallow puppy, floppy black ear merging into black eye patch on the left, and signature black raised @ curl with white counter on the right. Keep the exact angry-for-no-reason expression, two short inward-angled eyebrows, two dot eyes, tiny triangular button nose and separate downturned pout. The eye and brow on the dark patch are white. Do not add any details. Preserve the original full-bleed 1:1 square framing, margin, scale, angle and positions so it crops safely to a circle. Do not add a visible circular frame, border, words, decoration or red details on the dog. One single squared-off logo, ready to use. Change color only.
 
 </details>

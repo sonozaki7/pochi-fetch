@@ -1,6 +1,6 @@
 {
   "name": "pochi-fetch",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "private": true,
   "description": "Send an idea from a post to the AI, project or conversation you already use.",
   "license": "MIT",

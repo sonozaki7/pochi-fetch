@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Pochi Fetch",
   "description": "Bring a selected passage, post link or chart to your local Pochi app. Only when you click.",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "icons": { "128": "pochi.png" },
   "action": {
     "default_icon": "pochi.png",

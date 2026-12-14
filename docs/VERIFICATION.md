@@ -1,5 +1,11 @@
 # Beta verification
 
+## 0.1.4 · Cherry red and ink
+
+Checked the scowling avatar in circular crops from 20 to 116 px on light and dark backgrounds, and the matching icons in the app and extension. Black text on the cherry accent has a 4.72:1 contrast ratio. The release passed 46 tests, 172 layout checks at the six widths below, selected accessibility checks, and the local community and extension workflows. Phone screenshots use fictional data.
+
+In a local check with fictional X posts, a bare handle and an incidental mention were ignored. A direct question, a project shortcut and a request to remember something parsed as different requests. This is not live X delivery. The public beta still has no bot account connected.
+
 ## 0.1.3 · Pochi’s scowl
 
 Checked the round icon on light and dark backgrounds at 20, 32, 38, 48, 64 and 116 px. Both ears fit the round crop. Refreshed the three phone screenshots using fictional data. The build, type check, 46 tests, local community workflow and 172 Chromium and WebKit layout checks passed at the six widths below. The extension check passed separately using the installed Chrome for Testing via `CHROMIUM_PATH`.

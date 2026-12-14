@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
   <title id="title">Example: checkout completion by version</title>
   <desc id="desc">Three steps: 42 percent. One step: 54 percent. 500 shoppers per group.</desc>
-  <rect width="960" height="560" fill="#f8f9ff"/>
-  <g font-family="Arial, sans-serif" fill="#181a4c">
+  <rect width="960" height="560" fill="#fbfaf9"/>
+  <g font-family="Arial, sans-serif" fill="#161615">
     <text x="50" y="75" font-size="40" font-weight="bold">Checkout completion</text>
     <text x="52" y="122" font-size="24">Share of shoppers who finished checkout</text>
     <text x="50" y="222" font-size="31">Three steps</text>
     <text x="50" y="334" font-size="31">One step</text>
-    <rect x="264" y="165" width="378" height="88" rx="14" fill="#737fde"/>
-    <rect x="264" y="277" width="486" height="88" rx="14" fill="#181a4c"/>
+    <rect x="264" y="165" width="378" height="88" rx="14" fill="#f92d3d"/>
+    <rect x="264" y="277" width="486" height="88" rx="14" fill="#161615"/>
     <text x="665" y="223" font-size="38" font-weight="bold">42%</text>
     <text x="773" y="335" font-size="38" font-weight="bold">54%</text>
-    <path d="M264 400h540" stroke="#666b8a" stroke-width="2"/>
+    <path d="M264 400h540" stroke="#686566" stroke-width="2"/>
     <g font-size="23" text-anchor="middle"><text x="264" y="435">0%</text><text x="444" y="435">20%</text><text x="624" y="435">40%</text><text x="804" y="435">60%</text></g>
     <text x="50" y="510" font-size="24">Illustrative data · 500 shoppers per group</text>
   </g>
