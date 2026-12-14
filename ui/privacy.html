@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy · Pochi Fetch</title>
+  <link rel="icon" type="image/png" href="/pochi.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <a class="btn bare brand" href="/"><img width="34" height="34" alt="" src="/pochi.png">Back to Pochi</a>
+    <article class="panel stack policy">
+      <h1>Your posts, your choices</h1>
+      <p>Pochi Fetch is a beta. It doesn’t read your timeline, publish a post when you share a screenshot, or treat every example as something you like. Don’t include passwords, customer records or confidential work.</p>
+      <h2>Community accounts</h2>
+      <p>If you keep a draft while connecting OpenRouter, this tab temporarily holds its text and crop. Pochi clears that copy when you return, sign out or delete the account, and won’t restore it after ten minutes. You can uncheck the option before leaving. Review the draft before sending it.</p>
+      <p>On the public site, your passkey stays with your device or password manager. Pochi stores its public key and a random account ID. A cookie keeps you signed in for up to 30 days. There is no email reset. Keep access to your passkey.</p>
+      <p>Cloudflare hosts the service. Pochi stores your private questions, post text and links, answers, notes, and shortcuts in a database separate from the desktop app. They are scoped to your account, not public. This is not end-to-end encryption. Administrators and infrastructure providers could access stored text. A cropped image is processed for your answer, not saved in your community history.</p>
+      <p>If you link OpenRouter, Pochi saves an encrypted access key. Asking sends the question, selected content and any enabled matching notes to OpenRouter and a free model provider. Availability varies. Check <a href="https://openrouter.ai/privacy" rel="noreferrer">OpenRouter’s privacy policy</a>. Disconnect in Connect and revoke the key in <a href="https://openrouter.ai/settings/keys" rel="noreferrer">OpenRouter settings</a>.</p>
+      <h2>Desktop and one-hour phone access</h2>
+      <p>The private app keeps questions, images, answers, shortcuts, notes and receipts on the computer. Ollama runs there. If you separately choose another provider, it receives your selected content and may charge your account.</p>
+      <p>Phone access uses an expiring Cloudflare tunnel. Cloudflare carries the traffic. Anyone with a valid pairing code can see the personal inbox and notes and use shortcuts shared with phones. Keep codes private. Stop access on the computer or disconnect the phone when you’re done.</p>
+      <h2>Projects and X</h2>
+      <p>A connected AI app can read messages you explicitly queue for its inbox, including any text or matching notes in the preview. It can return a text reply. Remove access in Connect. This doesn’t erase copies the other app already received.</p>
+      <p>Review the message before handing it to another app. T3 draft links contain the text and may appear in your history. A direct send can start real work using the destination’s permissions and billing. Other services keep their own copies.</p>
+      <p>Live X replies are off in the community beta. In a configured private installation, requests fetched from X expire after 24 hours. Public replies, if enabled by an approved operator, don’t use your notes. Only make notes about your own choices.</p>
+      <h2>Keep or remove your information</h2>
+      <p>Use Memory to edit, download or forget notes. “Use in another AI” previews one memory space without post links. The full JSON download includes all your available notes and their links. Delete questions in Inbox. Forgetting a note doesn’t rewrite old answers. Account → Delete account removes community data and access; it doesn’t erase a device passkey, provider records or existing backups. Pochi does not sell information or use it to train models.</p>
+      <p>For a security or privacy concern, use the <a rel="noreferrer" href="https://github.com/sonozaki7/pochi-fetch/security">private reporting instructions</a>. Never post private data in a public issue.</p>
+    </article>
+  </main>
+</body>
+</html>

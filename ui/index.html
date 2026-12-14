@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf8f5">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Take a post to the AI you use. Ask about a chart, send an idea to a project, or remember what worked.">
+  <title>Pochi Fetch</title>
+  <link rel="icon" type="image/png" href="/pochi.png">
+  <link rel="apple-touch-icon" href="/icon.png">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header id="appbar">
+    <button type="button" class="brand bare" data-page="home" aria-label="Pochi home"><img src="/pochi.png" width="38" height="38" alt="">Pochi</button>
+    <div id="nav-slot"></div><div id="account"></div>
+  </header>
+  <main>
+    <div id="status" role="status" aria-live="polite"></div>
+    <section id="welcome" hidden></section>
+    <section id="pairing" hidden>
+      <div class="intro"><img class="hero" src="/icon.png" alt=""><h1>Pair your phone</h1>
+      <p>Scan the QR code on your computer, or enter the eight digits shown next to it.</p></div>
+      <form class="panel stack compact" id="pair-form">
+        <label>Pairing code<input id="digits" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{8}" maxlength="8" required></label>
+        <button class="primary">Connect phone</button>
+      </form>
+    </section>
+    <section id="home" hidden>
+      <div class="intro">
+        <div class="pup"><img class="hero" src="/icon.png" alt=""></div>
+        <h1>What did you find?</h1>
+        <p id="subtitle">Ask about a post or send an idea to a project.</p>
+      </div>
+      <form id="composer" class="panel">
+        <div id="photo" hidden></div>
+        <label class="sr" for="question">Your message</label>
+        <textarea id="question" rows="3" maxlength="3000" required placeholder="Could this work for us?" dir="auto"></textarea>
+        <div id="reference" class="stack subform" hidden>
+          <label>Post text <small>optional</small><textarea id="source" rows="3" maxlength="8000" dir="auto" placeholder="What did the post say?"></textarea></label>
+          <label>Original post <small>optional</small><input type="url" id="url" maxlength="1024" placeholder="https://x.com/…/status/…"></label>
+          <button type="button" id="import-trigger" class="bare mini"><i data-icon="file-up"></i> Import from Xbrain</button>
+          <input type="file" id="import-file" accept=".json,application/json" hidden>
+        </div>
+        <div class="row attach">
+          <button type="button" class="soft mini" id="upload"><i data-icon="image-plus"></i> Screenshot</button>
+          <button type="button" class="soft mini" id="toggle-source" aria-expanded="false" aria-controls="reference"><i data-icon="file-text"></i> Post text</button>
+          <input type="file" id="file" accept="image/*" hidden>
+        </div>
+        <div class="row actions">
+          <div class="picker grow"><i data-icon="send"></i><select id="destination" aria-label="Destination"></select><i data-icon="chevron-down"></i></div>
+          <button id="submit" type="submit" class="primary"><span>Ask Pochi</span><i data-icon="arrow-up"></i></button>
+        </div>
+        <div id="form-status" class="inline-msg" role="alert"></div>
+      </form>
+      <div id="compose-foot" class="row muted">
+        <button type="button" class="bare mini" id="example"><i data-icon="chart-no-axes-combined"></i> Try a chart</button>
+        <button type="button" class="bare mini" id="model-btn"></button>
+      </div>
+      <div id="result" aria-live="polite"></div>
+      <div id="home-extra"></div>
+    </section>
+    <section id="panel" hidden></section>
+    <div id="boot" role="status">Waking up Pochi…</div>
+    <noscript>Turn on JavaScript in your browser to use Pochi.</noscript>
+  </main>
+  <footer><a href="/privacy" target="_blank" rel="noopener">Privacy</a> <span aria-hidden="true">·</span> <a href="https://github.com/sonozaki7/pochi-fetch" target="_blank" rel="noopener">Source</a><span aria-hidden="true">·</span> Pochi Fetch</footer>
+  <dialog id="sheet" aria-labelledby="sheet-title"><div class="sheet-inner">
+    <div class="row between"><h2 id="sheet-title"></h2><button aria-label="Close" data-close class="icon-only bare"><i data-icon="x"></i></button></div>
+    <div id="sheet-body" class="stack"></div><div id="sheet-status" role="alert"></div>
+  </div></dialog>
+  <dialog id="crop" aria-labelledby="crop-title"><div class="sheet-inner stack">
+    <div class="row between"><h2 id="crop-title">Choose the useful part</h2><button class="icon-only bare" type="button" aria-label="Cancel crop" id="close-crop"><i data-icon="x"></i></button></div>
+    <p id="crop-help" class="muted">Drag a box around the post. Leave out other people’s messages and account details.</p>
+    <canvas id="crop-image" aria-describedby="crop-help" aria-label="Select the part to keep, or use the crop controls below."></canvas>
+    <details><summary>Adjust edges</summary><div id="crop-inputs" class="grid"></div></details>
+    <div class="row between"><button type="button" id="reset-crop" class="bare">Full image</button>
+      <button class="primary" id="apply-crop" type="button"><i data-icon="check"></i> Use selection</button>
+    </div><div id="crop-alert" role="alert"></div>
+  </div></dialog>
+</body></html>

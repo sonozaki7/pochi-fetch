@@ -1,0 +1,49 @@
+{
+  "name": "pochi-fetch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Send an idea from a post to the AI, project or conversation you already use.",
+  "license": "MIT",
+  "homepage": "https://pochi-fetch.sou-nozaki.workers.dev/",
+  "repository": "github:sonozaki7/pochi-fetch",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node src/cli.ts",
+    "phone": "node src/cli.ts --phone",
+    "test": "node --test test/*.test.* community/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "test:ui": "node test/ui.mjs",
+    "build": "node scripts/build.mjs",
+    "test:phone": "node test/phone-smoke.mjs",
+    "test:extension": "node test/extension-smoke.mjs",
+    "test:community": "node test/community-smoke.mjs",
+    "check": "npm run typecheck && npm test",
+    "verify": "npm run build && npm run check && npm run test:community && npm run test:ui && npm run test:extension",
+    "package": "node scripts/package.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@cloudflare/workers-types": "5.20261210.1",
+    "@fontsource-variable/nunito-sans": "5.3.1",
+    "@modelcontextprotocol/client": "2.5.0",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "jsqr": "1.4.0",
+    "lucide-static": "1.91.0",
+    "miniflare": "5.20261208.1",
+    "playwright": "1.66.0",
+    "typescript": "5.9.3",
+    "wrangler": "4.173.1"
+  },
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "1.4.2",
+    "@modelcontextprotocol/server": "2.5.0",
+    "@simplewebauthn/browser": "14.2.0",
+    "@simplewebauthn/server": "14.2.0",
+    "qrcode-generator": "2.0.4",
+    "zod": "4.6.7"
+  }
+}

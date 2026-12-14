@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Pochi Fetch",
+  "description": "Bring a selected passage, post link or chart to your local Pochi app. Only when you click.",
+  "version": "0.1.0",
+  "icons": { "128": "pochi.png" },
+  "action": {
+    "default_icon": "pochi.png",
+    "default_title": "Capture the visible X tab for Pochi"
+  },
+  "background": { "service_worker": "worker.js", "type": "module" },
+  "permissions": ["activeTab", "contextMenus"],
+  "externally_connectable": { "matches": ["http://127.0.0.1:4317/*"] }
+}
