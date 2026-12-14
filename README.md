@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/app-icon.png" width="92" alt="Pochi, a winking white puppy with a navy eye patch and one ear curled into an @ sign">
+  <img src="assets/app-icon.png" width="92" alt="Pochi, a scowling white puppy with a navy eye patch and one ear curled into an @ sign">
 </p>
 <h1 align="center">Pochi Fetch</h1>
 <p align="center"><strong>Take a post to the AI or project you already use.</strong></p>

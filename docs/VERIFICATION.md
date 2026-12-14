@@ -1,5 +1,9 @@
 # Beta verification
 
+## 0.1.3 · Pochi’s scowl
+
+Checked the round icon on light and dark backgrounds at 20, 32, 38, 48, 64 and 116 px. Both ears fit the round crop. Refreshed the three phone screenshots using fictional data. The build, type check, 46 tests, local community workflow and 172 Chromium and WebKit layout checks passed at the six widths below. The extension check passed separately using the installed Chrome for Testing via `CHROMIUM_PATH`.
+
 ## 0.1.2 · Wink and periwinkle
 
 The new face retains the raised @ ear. Checked the round avatar at 20, 32 and 48 pixels, the app colors on small and large screens, and the packaged artwork. The local release checks passed 46 automated tests, 172 browser layout states at 320, 375, 390, 768, 1024 and 1440 px, selected accessibility checks, and the community and extension workflows with fictional content. The sample chart keeps the same values.
