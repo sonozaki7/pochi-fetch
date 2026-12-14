@@ -1,5 +1,9 @@
 # Beta verification
 
+## 0.1.2 · Wink and periwinkle
+
+The new face retains the raised @ ear. Checked the round avatar at 20, 32 and 48 pixels, the app colors on small and large screens, and the packaged artwork. The local release checks passed 46 automated tests, 172 browser layout states at 320, 375, 390, 768, 1024 and 1440 px, selected accessibility checks, and the community and extension workflows with fictional content. The sample chart keeps the same values.
+
 ## 0.1.1 · Pochi’s mention ear
 
 The avatar, app icon and optional extension use the same artwork. Checked the circular crop at 20, 32 and 48 pixels on light and dark backgrounds and refreshed the phone screenshots with fictional data. The release passed 46 automated tests, 172 browser layout checks across six widths, the local community workflow and the isolated extension check. No X account or real model was used for this design change.

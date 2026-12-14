@@ -22,9 +22,13 @@ function draw() {
   const w=canvas.width, h=canvas.height;
   ctx.drawImage(img,0,0,w,h);
   const left=rect.Left*w, top=rect.Top*h, width=(rect.Right-rect.Left)*w, height=(rect.Bottom-rect.Top)*h;
-  ctx.fillStyle='rgba(32,20,18,.56)';
+  ctx.fillStyle='rgba(18,20,63,.56)';
   ctx.beginPath(); ctx.rect(0,0,w,h); ctx.rect(left,top,width,height); ctx.fill('evenodd');
-  ctx.strokeStyle='#ff8b52'; ctx.lineWidth=Math.max(2,w/250);
+  // A light keyline keeps the selection visible over both dark and light screenshots.
+  const line=Math.max(2,w/250);
+  ctx.strokeStyle='#fff'; ctx.lineWidth=line*2;
+  ctx.strokeRect(left,top,width,height);
+  ctx.strokeStyle='#4249ad'; ctx.lineWidth=line;
   ctx.strokeRect(left,top,width,height);
   for(const edge of edges) $('edge-'+edge).value=Math.round(rect[edge]*1000);
 }

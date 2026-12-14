@@ -1,8 +1,10 @@
-# Pochi’s mention ear
+# Pochi’s wink
 
-<img src="app-icon.png" width="140" alt="Pochi with one floppy ear and a raised ear shaped like an @ sign">
+<img src="app-icon.png" width="140" alt="Pochi, a winking white puppy with a navy eye patch and a raised ear shaped like an @ sign">
 
-Pochi perks up when someone calls. The raised ear curls into an **@**. Keep it on the viewer’s right. The floppy ear, tilted smile and pink tongue keep the face easy to read even when the curl is small.
+One ear perks up at an **@** mention. The other folds into a patch around Pochi’s open eye. Keep the wink and the curled ear on the viewer’s right.
+
+**Palette:** periwinkle `#98A2FC`, midnight blue `#181A4C`, snow white `#FFFFFF`. The app uses midnight blue on periwinkle or white for text. Use the pale wash `#F8F9FF` for larger backgrounds, not the saturated icon color.
 
 - [Full-size avatar](pochi.png) · 1254 × 1254 PNG. Use the whole square for an X profile. Let the app apply its own circular crop; don’t zoom or add a frame.
 - [App icon](app-icon.png) · 384 × 384 PNG. Used on the welcome, pairing and consent screens, on the home screen and in link previews.
@@ -10,15 +12,15 @@ Pochi perks up when someone calls. The raised ear curls into an **@**. Keep it o
 
 ## Design source
 
-Made with the built-in OpenAI image generation tool, using the [first Pochi icon](https://github.com/sonozaki7/pochi-fetch/blob/v0.1.0/assets/app-icon.png) as the edit target. The smaller files are resolution exports of the same artwork.
+Made with the built-in OpenAI image generation tool, using the [previous Pochi icon](https://github.com/sonozaki7/pochi-fetch/blob/v0.1.1/assets/app-icon.png) as the edit target. The smaller files are resolution exports of the same artwork.
 
 <details>
 <summary>Final design prompt</summary>
 
-> Use case: logo-brand. Edit target: the supplied current Pochi puppy avatar. Redesign this as a distinctive, instantly recognizable one-of-a-kind app icon and social avatar for Pochi, an AI puppy who perks up when someone @mentions it. Make one finished square logo image, edge-to-edge, NOT a presentation sheet.
+> Use case: logo-brand. EDIT TARGET: the supplied Pochi puppy avatar with a floppy left ear and the raised right ear shaped like an @. Produce one professionally art-directed, full-bleed 1:1 social/profile logo, not a presentation. The user wants a distinctly NEW FACE and a completely NEW COLOR PALETTE while keeping the ownable '@-ear' signature and simple cute style.
 >
-> Keep the cute cream mochi puppy, the tiny joyful face and warm palette of the reference, but *redraw* for a much more ownable silhouette. Here is the single graphic idea: the puppy has TWO very different ears. On the viewer's LEFT a single solid dark espresso, rounded floppy bean ear falls down. On the viewer's RIGHT, the ear has perked UP and curled into a beautiful, bold handwritten @ ligature. The curled @ shape IS the right ear itself, thick dark espresso with a very simple wide ivory negative-space spiral cut into it and a small dark oval core. The outline of this curled ear rises distinctly ABOVE the upper-right side of the head, growing from and joined directly to its edge, like a curled round puppy ear listening. Make it graphically clear at thumbnail size with a single sweeping curl, chunky and rounded like a brush cut from paper. It should look like an @ on the second look, not a thin typographic glyph. Do not put an @ on top of another ear. No third ear, no floating symbols, no headset, no ear over the eye.
+> Change the face AS MUCH as the colors: Give the pup a very endearing, knowing, cheeky “got it!” WINK. Replace the current dot-dot W smile completely. On the viewer’s LEFT, the floppy ear flows into one organic, chunky midnight-blue puppy fur patch surrounding a single small white vertical oval eye — a bold reversed-out eye. On viewer's RIGHT, the other eye is a closed wink drawn as a short, thick, playful curved arc with rounded ends on the white fur. A slightly larger rounded triangular, inky button nose. Beneath it a short asymmetric upturned swoosh for a cheeky sideways smile, an unmistakable new expression. No tongue, no W mouth, no other eye, no brows. Make eyes, nose and smile bold and legible at 32px. The expression is lovable and confident, not smug. Tidy softly squared marshmallow cheeks, friendly and a little off-kilter. Keep the head tilt. Refine the mascot like a clever Japanese record-label graphic or a premium indie app icon. It must still be clearly a puppy.
 >
-> An inquisitive slight head tilt towards the raised ear, bouncy asymmetry. Large softly squared-off cream rice-cake face, chubby flattened chin, two evenly spaced dark dot eyes, a small dark horizontal oval nose and simple curved smile, one pop of strawberry pink tongue peeking out. Keep facial features dark and large enough for a tiny avatar. Flat warm saturated cantaloupe-peach background, richer than the original, to make the ivory silhouette pop. Espresso should be deep and almost black. No fur or detail, no cheeks, no shadows, no surface texture, no gloss, no gradient. Sophisticated minimal Japanese indie stationery mark, with the memorable gesture and exact curves of a real designer's graphic mon, not stock emoji or generic AI branding. Center the visual weight of the whole asymmetrical mark and set it large, about 77% of canvas width. Fit the complete head including both ears inside an imaginary central circle with comfortable margins, clean full-bleed square background. No actual circle or tile, no outline around canvas, no lettering or words, no stars, no coins, no Shiba inu, no Dogecoin associations, no collar, no body.
+> THREE FLAT COLORS ONLY: a solid luminous periwinkle-blue background approx #A5A9FF edge-to-edge, very deep blue-black indigo ink approx #171A49 for every dark shape, pure snow white for the head and eye. No trace of orange, brown, peach, yellow, pink, gold or beige. Keep the signature two-ear silhouette: on viewer's left ONE long dark floppy ear; on viewer's right one raised, rounded dark ear with the very legible white @ negative-space curl worked into the shape precisely as in the reference. No third ear, no separate symbols, no lettering or words. The dark ear's spiral is an integral part of the image. Keep the whole head including ears centered and generously sized, around 77% of the width with breathing room and safe for a round crop; keep upper-right ear inside that imaginary circle. No visible enclosing circle, no sticker border, no rounded tile, no 3D, no gradients, shadows, highlights or textures, no accessory, no coins, no Shiba Inu resemblance. Confident flowing organic curves, minimal, iconic and bold.
 
 </details>

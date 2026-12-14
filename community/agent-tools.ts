@@ -17,7 +17,7 @@ export async function agentTools(req:Request,space:Workspace,link:string) {
   };
   const current=find(await space.read());
   check(current,'This app is disconnected.',401);
-  const server=new McpServer({name:'pochi-fetch',version:'0.1.1'}, {instructions,maxToolInputElements:10,logger:{}});
+  const server=new McpServer({name:'pochi-fetch',version:'0.1.2'}, {instructions,maxToolInputElements:10,logger:{}});
   server.registerTool('pochi_list',{
     description:'List open requests explicitly queued for this Pochi inbox. No other conversations or notes.',
     inputSchema:z.strictObject({offset:z.int().min(0).max(100).optional()}),annotations:readOnly
